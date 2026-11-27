@@ -1,0 +1,39 @@
+
+{
+
+"items": [
+{ "id": 1, "reference": "PC001", "designation": "PC Portable HP Pavilion", "categorie": "Ordinateurs", "prixAchat": 4500, "prix Vente": 5500, "quantite": 8, "seuil": 3, "supplierId": 1 },
+{ "id": 2, "reference": "EC002", "designation": "Ecran Samsung 24 pouces", "categorie": "Ecrans", "prixAchat": 1200, "prix Vente": 1600, "quantite": 15, "seuil": 5, "supplierId": 2 },
+{ "id": 3, "reference": "CL003", "designation": "Clavier Logitech K120", "categorie": "Accessoires", "prixAchat": 120, "prixVente":199, "quantite": 2, "seuil": 10, "supplierId": 3  },
+{ "id": 4, "reference": "SO004", "designation": "Souris OptiqueUSB", "categorie": "Accessoires", "prixAchat": 60, "prix'Vente": 99,"quantite": 30, "seuil": 10, "supplierId": 3 },
+{"id": 5, "reference": "IM005", "designation": "Imprimante CanonPIXMA", "categorie": "Imprimantes", "prixAchat": 800, "prix Vente":1100, "quantite": 4, "seuil": 2, "supplier Id": 4 },
+{ "id": 6, "reference": "DD006", "designation": "Disque Dur 1TBSeagate", "categorie": "Stockage", "prixAchat": 450, "prix Vente": 650,"quantite": 20, "seuil": 5, "supplierId": 2 },
+{ "id": 7, "reference": "RA007", "designation": "RAM 8GB DDR4","categorie": "Composants", "prixAchat": 250, "prixVente": 380, "quantite": 1, "seuil": 5, "supplierId": 5 },
+{"id": 8, "reference": "CA008", "designation": "Boitier PC Gaming","categorie": "Composants", "prixAchat": 600, "prixVente": 850, "quantite": 6, "seuil": 3, "supplierId": 5 },
+{ "id": 9, "reference": "TA009", "designation": "Tablette Samsung Tab A8", "categorie": "Tablettes", "prixAchat": 1800, "prix Vente":2300, "quantite": 7, "seuil": 3, "supplierId": 1 },
+{ "id": 10, "reference": "CH010", "designation": "Chargeur Universel 65W", "categorie": "Accessoires", "prixAchat": 150, "prix'Vente": 250, "quantite": 25, "seuil": 10, "supplierId": 4 }
+
+ ],
+
+"suppliers": [
+{ "id": 1, "raisonSociale": "Techno'Plus SARL", "ville": "Agadir", "telephone": "0661234567", "email": "contact@technoplus.ma" },
+{"id": 2, "raisonSociale": "InfoStock Distribution", "ville": "Casablanca", "telephone": "0662345678", "email": "info@infostock.ma" },
+{ "id": 3, "raisonSociale": "Accessoires Pro", "ville": "Marrakech", "telephone": "0663456789", "email": "vente@accessoirespro.ma" },
+{ "id": 4, "raisonSociale": "Print'House Maroc", "ville": "Rabat", "telephone": "0664567890", "email": "contact@printhouse.ma" },
+{ "id": 5, "raisonSociale": "PC Components DZ", "ville": "Tanger", "telephone": "0665678901", "email": "hello@pccomponents.ma" }
+
+ ],
+
+"movements": [
+{ "id": 1, "itemId": 1, "type": "entree", "quantite": 5, "date": "2026-11-01", "motif": "Achat fournisseur" },
+{ "id": 2, "itemId": 1, "type": "sortie", "quantite": 2, "date": "2026-11-05", "motif": "Vente client" },
+{"id": 3, "itemId": 2, "type": "entree", "quantite": 10, "date": "2026-11-02", "motif": "Achat fournisseur" },
+{"id": 4, "itemId": 3, "type": "sortie", "quantite": 8, "date": "2026-11-10", "motif": "Vente client" },
+{"id": 5, "itemId": 5, "type": "entree", "quantite": 3, "date": "2026-11-03", "motif": "Achat fournisseur" },
+{"id": 6, "itemId": 6, "type": "sortie", "quantite": 4, "date": "2026-11-12", "motif": "Vente client" },
+{"id": 7, "itemId": 7, "type": "sortie", "quantite": 4, "date": "2026-11-15", "motif": "Vente client" },
+{ "id": 8, "itemId": 10, "type": "entree", "quantite": 20, "date":"2026-11-08", "motif": "Achat fournisseur" },
+{ "id": 9, "itemId": 4, "type": "sortie", "quantite": 5, "date":"2026-11-18", "motif": "Vente client" },
+{ "id": 10, "itemId": 9, "type": "entree", "quantite": 4, "date":"2026-11-20", "motif": "Achat fournisseur" }
+]
+ }
