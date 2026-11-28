@@ -1,10 +1,10 @@
 {
   "items": [
     {
+      "id": "SQ0IzMXqh44",
       "name": "Iphone18 pro max",
       "price": 18000,
-      "stock": 132,
-      "id": "SQ0IzMXqh44"
+      "stock": 132
     }
   ],
   "suppliers": [
@@ -46,99 +46,18 @@
   ],
   "movements": [
     {
-      "id": "1",
-      "itemId": 1,
-      "type": "entree",
-      "quantite": 5,
-      "date": "2026-11-01",
-      "motif": "Achat fournisseur"
-    },
-    {
-      "id": "2",
-      "itemId": 1,
-      "type": "sortie",
-      "quantite": 2,
-      "date": "2026-11-05",
-      "motif": "Vente client"
-    },
-    {
-      "id": "3",
-      "itemId": 2,
-      "type": "entree",
-      "quantite": 10,
-      "date": "2026-11-02",
-      "motif": "Achat fournisseur"
-    },
-    {
-      "id": "4",
-      "itemId": 3,
-      "type": "sortie",
-      "quantite": 8,
-      "date": "2026-11-10",
-      "motif": "Vente client"
-    },
-    {
-      "id": "5",
-      "itemId": 5,
-      "type": "entree",
-      "quantite": 3,
-      "date": "2026-11-03",
-      "motif": "Achat fournisseur"
-    },
-    {
-      "id": "6",
-      "itemId": 6,
-      "type": "sortie",
-      "quantite": 4,
-      "date": "2026-11-12",
-      "motif": "Vente client"
-    },
-    {
-      "id": "7",
-      "itemId": 7,
-      "type": "sortie",
-      "quantite": 4,
-      "date": "2026-11-15",
-      "motif": "Vente client"
-    },
-    {
-      "id": "8",
-      "itemId": 10,
-      "type": "entree",
-      "quantite": 20,
-      "date": "2026-11-08",
-      "motif": "Achat fournisseur"
-    },
-    {
-      "id": "9",
-      "itemId": 4,
-      "type": "sortie",
-      "quantite": 5,
-      "date": "2026-11-18",
-      "motif": "Vente client"
-    },
-    {
-      "id": "10",
-      "itemId": 9,
-      "type": "entree",
-      "quantite": 4,
-      "date": "2026-11-20",
-      "motif": "Achat fournisseur"
-    },
-    {
+      "id": "RY4GPgJCLAM",
       "productId": "SQ0IzMXqh44",
       "type": "entree",
       "quantity": 10,
-      "date": "2026-11-28",
-      "id": "RY4GPgJCLAM"
+      "date": "2026-11-28"
     },
     {
+      "id": "lrLZUNFi_1E",
       "productId": "SQ0IzMXqh44",
       "type": "entree",
       "quantity": 12,
-      "date": "2026-11-28",
-      "id": "lrLZUNFi_1E"
+      "date": "2026-11-28"
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
 }
