@@ -1,12 +1,12 @@
 import { configureStore } from "@reduxjs/toolkit";
-import itemesReducer from "./itemsSlice";
+import itemsReducer from "./itemsSlice";
 import suppliersReducer from "./suppliersSlices";
-import movementsRudcer from "./movementsSlices";
+import movementsReducer from "./movementsSlices";
 
-export const store = configureStore ({
-    reducer: {
-        itemesReducer ,
-        suppliersReducer ,
-        movementsRudcer ,
-    },
+export const store = configureStore({
+  reducer: {
+    items: itemsReducer,
+    suppliers: suppliersReducer,
+    movements: movementsReducer,
+  },
 });
