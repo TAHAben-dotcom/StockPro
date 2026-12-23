@@ -5,6 +5,12 @@
       "name": "Iphone18 pro max",
       "price": 18000,
       "stock": 132
+    },
+    {
+      "name": "macbook pro M4",
+      "price": 30000,
+      "stock": 2,
+      "id": "-Qtn9vL"
     }
   ],
   "suppliers": [
